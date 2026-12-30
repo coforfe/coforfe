@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-Soy Carlos Ortega, científico de datos y consultor independiente en España. Coordino el [Grupo de Usuarios de R de Madrid](https://madrid.r-es.org) desde 2012, he escrito un libro sobre modelado de datos y paquetes de R para H2O y para explicar modelos, y estudio textos antiguos en clave.
+Soy Carlos Ortega, científico de datos y consultor independiente en España. Coordino el [Grupo de Usuarios de R de Madrid](https://madrid.r-es.org) desde 2012, he escrito un libro sobre modelado de datos y varios paquetes de R, y estudio textos antiguos en clave.
 
 ## El libro
 
@@ -36,6 +36,14 @@ install.packages("h2oplyr")
 
 ```r
 remotes::install_github("coforfe/shapiqR")
+```
+
+### [emeansRcpp](https://github.com/coforfe/emeansRcpp)
+
+k-means para muchos datos, en pocas pasadas. Es una versión en R, con motor en C++, de e-means, el algoritmo por lotes que publicó Meta FAIR en 2026. El resultado es un objeto `kmeans`, así que el código escrito para `kmeans()` sigue funcionando.
+
+```r
+remotes::install_github("coforfe/emeansRcpp")
 ```
 
 ## Textos en clave

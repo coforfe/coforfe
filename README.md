@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-I'm Carlos Ortega, a data scientist and independent consultant in Spain. I have coordinated the [Madrid R Users Group](https://madrid.r-es.org) since 2012, I have written a book on modelling data and R packages for H2O and model explanation, and I study old texts in cipher.
+I'm Carlos Ortega, a data scientist and independent consultant in Spain. I have coordinated the [Madrid R Users Group](https://madrid.r-es.org) since 2012, I have written a book on modelling data and several R packages, and I study old texts in cipher.
 
 ## The book
 
@@ -36,6 +36,14 @@ Which features moved a prediction, and which ones moved it together? Shapley val
 
 ```r
 remotes::install_github("coforfe/shapiqR")
+```
+
+### [emeansRcpp](https://github.com/coforfe/emeansRcpp)
+
+k-means for large data, in a few passes. An R port, with a C++ engine, of e-means, the mini-batch algorithm published by Meta FAIR in 2026. The result is a `kmeans` object, so code written for `kmeans()` keeps working.
+
+```r
+remotes::install_github("coforfe/emeansRcpp")
 ```
 
 ## Texts in cipher
