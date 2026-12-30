@@ -20,13 +20,15 @@ El modelado de datos con R y Python, desde la exploración y la limpieza hasta l
 
 ## El paquete de R
 
-### [h2oplyr](https://cran.r-project.org/package=h2oplyr)
+### [h2oplyr](https://github.com/coforfe/h2oplyr)
 
 Manipulación de datos al estilo tidy sobre tablas remotas de H2O: seleccionar, filtrar, crear columnas, agregar, unir y cambiar de formato, con todo el trabajo en el clúster de H2O. Está en CRAN, con un tutorial en inglés.
 
 ```r
 install.packages("h2oplyr")
 ```
+
+[Código y guía en GitHub](https://github.com/coforfe/h2oplyr) · [CRAN](https://cran.r-project.org/package=h2oplyr)
 
 ## Textos en clave
 

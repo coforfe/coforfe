@@ -20,13 +20,15 @@ Data modelling with R and Python, from exploration and cleaning to validation, i
 
 ## The R package
 
-### [h2oplyr](https://cran.r-project.org/package=h2oplyr)
+### [h2oplyr](https://github.com/coforfe/h2oplyr)
 
 Tidy data manipulation on remote H2O frames: select, filter, mutate, aggregate, join and reshape, with all the work done in the H2O cluster. On CRAN, with a tutorial.
 
 ```r
 install.packages("h2oplyr")
 ```
+
+[Code and guide on GitHub](https://github.com/coforfe/h2oplyr) · [CRAN](https://cran.r-project.org/package=h2oplyr)
 
 ## Texts in cipher
 
