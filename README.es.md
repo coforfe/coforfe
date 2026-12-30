@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-Soy Carlos Ortega, científico de datos y consultor independiente en España. Coordino el [Grupo de Usuarios de R de Madrid](https://madrid.r-es.org) desde 2012, he escrito un libro sobre modelado de datos y un paquete de R para H2O, y estudio textos antiguos en clave.
+Soy Carlos Ortega, científico de datos y consultor independiente en España. Coordino el [Grupo de Usuarios de R de Madrid](https://madrid.r-es.org) desde 2012, he escrito un libro sobre modelado de datos y paquetes de R para H2O y para explicar modelos, y estudio textos antiguos en clave.
 
 ## El libro
 
@@ -18,7 +18,7 @@ El modelado de datos con R y Python, desde la exploración y la limpieza hasta l
 
 <br clear="left">
 
-## El paquete de R
+## Paquetes de R
 
 ### [h2oplyr](https://github.com/coforfe/h2oplyr)
 
@@ -29,6 +29,14 @@ install.packages("h2oplyr")
 ```
 
 [Código y guía en GitHub](https://github.com/coforfe/h2oplyr) · [CRAN](https://cran.r-project.org/package=h2oplyr)
+
+### [shapiqR](https://github.com/coforfe/shapiqR)
+
+¿Qué variables han movido una predicción, y cuáles lo han hecho juntas? Valores de Shapley e interacciones de cualquier orden, exactos en modelos de árboles. Es una versión en R, con núcleos en C++, de la biblioteca de Python [shapiq](https://github.com/mmschlk/shapiq).
+
+```r
+remotes::install_github("coforfe/shapiqR")
+```
 
 ## Textos en clave
 

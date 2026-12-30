@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-I'm Carlos Ortega, a data scientist and independent consultant in Spain. I have coordinated the [Madrid R Users Group](https://madrid.r-es.org) since 2012, I have written a book on modelling data and an R package for H2O, and I study old texts in cipher.
+I'm Carlos Ortega, a data scientist and independent consultant in Spain. I have coordinated the [Madrid R Users Group](https://madrid.r-es.org) since 2012, I have written a book on modelling data and R packages for H2O and model explanation, and I study old texts in cipher.
 
 ## The book
 
@@ -18,7 +18,7 @@ Data modelling with R and Python, from exploration and cleaning to validation, i
 
 <br clear="left">
 
-## The R package
+## R packages
 
 ### [h2oplyr](https://github.com/coforfe/h2oplyr)
 
@@ -29,6 +29,14 @@ install.packages("h2oplyr")
 ```
 
 [Code and guide on GitHub](https://github.com/coforfe/h2oplyr) · [CRAN](https://cran.r-project.org/package=h2oplyr)
+
+### [shapiqR](https://github.com/coforfe/shapiqR)
+
+Which features moved a prediction, and which ones moved it together? Shapley values and interactions of any order, exact for tree models. An R port of the Python library [shapiq](https://github.com/mmschlk/shapiq), with C++ kernels.
+
+```r
+remotes::install_github("coforfe/shapiqR")
+```
 
 ## Texts in cipher
 
