@@ -79,6 +79,23 @@ Each study is reproducible: the code, data and sources are in its repository, al
 
 <sub>The transcriptions and readings were made with Claude models and have yet to be reviewed by an expert.</sub>
 
+## History
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://coforfe.github.io/castillo-olite-1939/"><img src="assets/castillo-olite.jpg" alt="1945 map of Cartagena harbour with the course of the Castillo Olite in front of La Parajola battery"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://coforfe.github.io/castillo-olite-1939/">The sinking of the Castillo Olite</a></h3>
+<p>Cartagena, 7 March 1939: a coastal gun sinks a ship with some two thousand of Franco's soldiers on board. An animated reconstruction on a 1945 map, with what happened before and after in the city. Every scene cites its sources.</p>
+<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Watch it</a></b> (9 minutes, in Spanish) · <a href="https://github.com/coforfe/castillo-olite-1939">Sources and code</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Made with Claude models and yet to be reviewed by a historian.</sub>
+
 ## R and the community
 
 - **[Madrid R Users Group](https://github.com/coforfe/Grupo_R_Madrid)**: materials from our meetings since 2021. [Join us on Meetup](https://www.meetup.com/grupo-de-usuarios-de-r-de-madrid/).
@@ -89,4 +106,4 @@ Each study is reproducible: the code, data and sources are in its repository, al
 
 [LinkedIn](https://es.linkedin.com/in/carlosortegafernandez) · [Questions about the book](https://github.com/coforfe/the-art-of-modelling-data/issues)
 
-<sub>Images: letters and notice, Biblioteca Nacional de España, CC BY 4.0, cropped. Voynich, Beinecke MS 408, Yale University Library, cropped and marked. Mute Book, G. A. Wiegers and P. S. van Koningsveld (Brill, 2023), <a href="https://doi.org/10.6084/m9.figshare.24138933.v1">figshare</a>, CC BY 4.0, cropped, contrast adjusted.</sub>
+<sub>Images: letters and notice, Biblioteca Nacional de España, CC BY 4.0, cropped. Voynich, Beinecke MS 408, Yale University Library, cropped and marked. Mute Book, G. A. Wiegers and P. S. van Koningsveld (Brill, 2023), <a href="https://doi.org/10.6084/m9.figshare.24138933.v1">figshare</a>, CC BY 4.0, cropped, contrast adjusted. Map of Cartagena, MTN50, first edition, 1945, CC BY 4.0 ign.es, with the reconstruction drawn on it.</sub>

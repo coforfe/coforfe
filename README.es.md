@@ -79,6 +79,23 @@ Todos los estudios son reproducibles: el código, los datos y las fuentes están
 
 <sub>Las transcripciones y lecturas están hechas con modelos de Claude y falta que las revise una persona experta.</sub>
 
+## Historia
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://coforfe.github.io/castillo-olite-1939/"><img src="assets/castillo-olite.jpg" alt="Mapa de 1945 del puerto de Cartagena con el rumbo del Castillo Olite ante la batería de La Parajola"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://coforfe.github.io/castillo-olite-1939/">El hundimiento del Castillo Olite</a></h3>
+<p>Cartagena, 7 de marzo de 1939: un cañón de costa hunde un barco con unos dos mil soldados franquistas a bordo. Recreación animada sobre un mapa de 1945, con lo que pasó antes y después en la ciudad. Cada escena cita sus fuentes.</p>
+<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Ver la recreación</a></b> (9 minutos) · <a href="https://github.com/coforfe/castillo-olite-1939/blob/main/README.es.md">Fuentes y código</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Hecha con modelos de Claude; falta que la revise un historiador.</sub>
+
 ## R y la comunidad
 
 - **[Grupo de Usuarios de R de Madrid](https://github.com/coforfe/Grupo_R_Madrid)**: materiales de las reuniones desde 2021. [Apúntate en Meetup](https://www.meetup.com/grupo-de-usuarios-de-r-de-madrid/).
@@ -89,4 +106,4 @@ Todos los estudios son reproducibles: el código, los datos y las fuentes están
 
 [LinkedIn](https://es.linkedin.com/in/carlosortegafernandez) · [Dudas sobre el libro](https://github.com/coforfe/the-art-of-modelling-data/issues)
 
-<sub>Imágenes: cartas y anuncio, Biblioteca Nacional de España, CC BY 4.0, recortadas. Voynich, Beinecke MS 408, Yale University Library, recortada y con marcas. Libro Mudo, G. A. Wiegers y P. S. van Koningsveld (Brill, 2023), <a href="https://doi.org/10.6084/m9.figshare.24138933.v1">figshare</a>, CC BY 4.0, recortada y con el contraste ajustado.</sub>
+<sub>Imágenes: cartas y anuncio, Biblioteca Nacional de España, CC BY 4.0, recortadas. Voynich, Beinecke MS 408, Yale University Library, recortada y con marcas. Libro Mudo, G. A. Wiegers y P. S. van Koningsveld (Brill, 2023), <a href="https://doi.org/10.6084/m9.figshare.24138933.v1">figshare</a>, CC BY 4.0, recortada y con el contraste ajustado. Mapa de Cartagena, MTN50, primera edición, 1945, CC BY 4.0 ign.es, con la recreación dibujada encima.</sub>
