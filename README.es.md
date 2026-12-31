@@ -88,8 +88,8 @@ Todos los estudios son reproducibles: el código, los datos y las fuentes están
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://coforfe.github.io/castillo-olite-1939/">El hundimiento del Castillo Olite</a></h3>
-<p>Cartagena, 7 de marzo de 1939: un cañón de costa hunde un barco con unos dos mil soldados franquistas a bordo. Recreación animada sobre un mapa de 1945, con lo que pasó antes y después en la ciudad. Cada escena cita sus fuentes.</p>
-<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Ver la recreación</a></b> (9 minutos) · <a href="https://github.com/coforfe/castillo-olite-1939/blob/main/README.es.md">Fuentes y código</a></p>
+<p>Cartagena, 7 de marzo de 1939: un cañón de costa hunde un barco con unos dos mil soldados franquistas a bordo. Recreación animada sobre un mapa de 1945, con lo que pasó antes y después en la ciudad. Cada escena cita sus fuentes, y ahora una voz lee los comentarios.</p>
+<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Ver y escuchar</a></b> (10 minutos) · <a href="https://github.com/coforfe/castillo-olite-1939/blob/main/README.es.md">Fuentes y código</a></p>
 </td>
 </tr>
 </table>

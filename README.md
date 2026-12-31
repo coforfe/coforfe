@@ -88,8 +88,8 @@ Each study is reproducible: the code, data and sources are in its repository, al
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://coforfe.github.io/castillo-olite-1939/">The sinking of the Castillo Olite</a></h3>
-<p>Cartagena, 7 March 1939: a coastal gun sinks a ship with some two thousand of Franco's soldiers on board. An animated reconstruction on a 1945 map, with what happened before and after in the city. Every scene cites its sources.</p>
-<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Watch it</a></b> (9 minutes, in Spanish) · <a href="https://github.com/coforfe/castillo-olite-1939">Sources and code</a></p>
+<p>Cartagena, 7 March 1939: a coastal gun sinks a ship with some two thousand of Franco's soldiers on board. An animated reconstruction on a 1945 map, with what happened before and after in the city. Every scene cites its sources, and a voice now reads the commentary aloud.</p>
+<p><b><a href="https://coforfe.github.io/castillo-olite-1939/">Watch and listen</a></b> (10 minutes, in Spanish) · <a href="https://github.com/coforfe/castillo-olite-1939">Sources and code</a></p>
 </td>
 </tr>
 </table>
