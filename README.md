@@ -46,6 +46,23 @@ k-means for large data, in a few passes. An R port, with a C++ engine, of e-mean
 remotes::install_github("coforfe/emeansRcpp")
 ```
 
+## Elections
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://coforfe.github.io/elecciones-generales-2026/"><img src="assets/elections.jpg" alt="Polls from 2024 to 2026, the trend of the poll aggregator and the result of 29 November 2026 for PP, PSOE, VOX and SUMAR"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/coforfe/elecciones-generales-2026">Spain's 2026 general election</a></h3>
+<p>Eleven ways to estimate the same election in R: MRP, raking, calibration, a Bayesian poll aggregator and seats by province. Each one is then checked against the result of 29 November, including the ones that failed.</p>
+<p><b><a href="https://coforfe.github.io/elecciones-generales-2026/">Read the summary</a></b> (in Spanish) · <a href="https://github.com/coforfe/elecciones-generales-2026">Approaches, results and code</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Made with Claude models. Estimated before the election and published afterwards; the results are taken from Wikipedia.</sub>
+
 ## Texts in cipher
 
 Each study is reproducible: the code, data and sources are in its repository, along with what remains in doubt.

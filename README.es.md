@@ -46,6 +46,23 @@ k-means para muchos datos, en pocas pasadas. Es una versión en R, con motor en 
 remotes::install_github("coforfe/emeansRcpp")
 ```
 
+## Elecciones
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://coforfe.github.io/elecciones-generales-2026/"><img src="assets/elections.jpg" alt="Encuestas de 2024 a 2026, tendencia del agregador y resultado del 29 de noviembre de 2026 para PP, PSOE, VOX y SUMAR"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/coforfe/elecciones-generales-2026/blob/main/README.es.md">Las elecciones generales de 2026</a></h3>
+<p>Once formas de estimar las mismas elecciones con R: MRP, raking, calibración, un agregador bayesiano de encuestas y escaños por provincia. Después, cada una se compara con el resultado del 29 de noviembre, también las que fallaron.</p>
+<p><b><a href="https://coforfe.github.io/elecciones-generales-2026/">Leer el resumen</a></b> · <a href="https://github.com/coforfe/elecciones-generales-2026/blob/main/README.es.md">Aproximaciones, resultados y código</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Hecho con modelos de Claude. Estimado antes de las elecciones y publicado después; los resultados se toman de Wikipedia.</sub>
+
 ## Textos en clave
 
 Todos los estudios son reproducibles: el código, los datos y las fuentes están en su repositorio, junto con lo que sigue en duda.
