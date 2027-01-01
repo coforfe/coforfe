@@ -71,7 +71,7 @@ Todos los estudios son reproducibles: el código, los datos y las fuentes están
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md"><img src="assets/letters.jpg" alt="Renglones de cartas en cifra de los siglos XVI y XVII"></a>
-<h3><a href="https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md">Cartas en clave, 1523-1841</a></h3>
+<h3><a href="https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md">Cartas en clave, 1521-1841</a></h3>
 <p>Correspondencia secreta de la historia de España: por qué se escribió cada carta, quién es quién y cómo se reconstruyó la clave. <b>Empieza por aquí</b>: enlaza con todas las cartas.</p>
 </td>
 <td width="50%" valign="top">

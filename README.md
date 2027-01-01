@@ -71,7 +71,7 @@ Each study is reproducible: the code, data and sources are in its repository, al
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/coforfe/cartas-cifradas"><img src="assets/letters.jpg" alt="Lines from letters in cipher of the 16th and 17th centuries"></a>
-<h3><a href="https://github.com/coforfe/cartas-cifradas">Letters in cipher, 1523-1841</a></h3>
+<h3><a href="https://github.com/coforfe/cartas-cifradas">Letters in cipher, 1521-1841</a></h3>
 <p>Secret correspondence from Spanish history: why each letter was written, who is who, and how the key was rebuilt. <b>Start here</b>: it links to every letter.</p>
 </td>
 <td width="50%" valign="top">
